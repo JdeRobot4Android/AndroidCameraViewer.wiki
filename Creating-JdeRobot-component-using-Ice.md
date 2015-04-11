@@ -1,5 +1,3 @@
-# Creating JdeRobot Android component using Ice
-
 This wiki explains how to get started with creating an android JdeRobot component.
 
 ## What you will need
@@ -23,8 +21,9 @@ ZeroC hosts an Eclipse plug-in site that you can add to your Eclipse configurati
 * Enter a name in the Name field, such as ZeroC
 * In the Location field, enter https://zeroc.com/download/eclipse
 * Click OK
-[[Images/AddZeroC]]
+[[/Images/AddZeroC.png]]
 * Select the Slice2Java plug-in as per the version of ICE on your system and click Next
+[[/Images/SelectVersion.png]]
 * Click Next again
 * If you agree to the license terms, check the box and click Finish
 * Click OK if you are warned about unsigned content.
@@ -36,12 +35,18 @@ The Slice2Java plug-in automatically configures a workspace classpath variable n
 
 ## Activating the Slice2Java Plug-in for a Project
 
-You can activate the Slice2Java plug-in for your project by right-clicking on the project, choosing Slice2Java and clicking Add Slice2Java builder. The plug-in immediately makes several additions to your project:
+You can activate the Slice2Java plug-in for your project by right-clicking on the project, choosing Slice2Java and clicking Add Slice2Java builder. 
+
+[[/Images/AddSliceBuilder.png]]
+
+The plug-in immediately makes several additions to your project:
 Creates a slice subdirectory to contain your Slice files. The plug-in automatically compiles any Slice file that you add to this directory.
 Creates a generated subdirectory to hold the Java source files that the slice2java translator generates from your Slice files.
 Adds a library reference to the Ice run time JAR file (Ice.jar). The plug-in assumes that the JAR file resides in the lib subdirectory of your Ice installation.
 
 Now add the JdeRobot slice files to slice directory in your project. You can find at JdeRobot/src/stable/interfaces/slice/jderobot . After adding them you will see that java source files are automatically generated. Now you can use the methods in these files by just importing the required class.
+
+[[/Images/LibrariesAdded.png]]
 
 ## Android components
 
@@ -51,3 +56,7 @@ At present there are three jderobot android components.
 * [AndroidCameraServer](https://github.com/JdeRobot4Android/AndroidCameraServer), that lets you send images from android camera to any jderobot component that needs it. [Youtube Video](https://www.youtube.com/watch?v=_d_8pzFQOZ4).
 * [AndroidCameraViewer](https://github.com/JdeRobot4Android/AndroidCameraViewer), that fetches images sent by camera on robot. [Youtube Video](https://www.youtube.com/watch?v=LWnijigJVLo).
 
+## Additional Info
+
+* Official manual page of [Eclipse Plug-In](https://doc.zeroc.com/display/Ice/Eclipse+Plug-in)
+* The sample programs of Ice for android are available [here](https://zeroc.com/download.html#demo). They are present in Ice-3.5.1-demos/demoj/android/ . There are 3 demos explaining Ice usage. You can find their info [here](https://zeroc.com/android.html).
