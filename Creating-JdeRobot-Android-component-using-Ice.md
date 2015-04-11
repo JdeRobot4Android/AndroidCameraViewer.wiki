@@ -30,7 +30,8 @@ ZeroC hosts an Eclipse plug-in site that you can add to your Eclipse configurati
 
 ## Configuring Slice2Java plugin
 
-Choose Window -> Preferences, select Slice2Java, and review the default setting for the location of your Ice installation. The property pane will display an error message if the plug-in considers the specified location to be invalid. If necessary, click Browse... to pick the top-level directory of your Ice installation and apply your changes.
+Choose Window -> Preferences, select Slice2Java, and review the default setting for the location of your Ice installation. The property pane will display an error message if the plug-in considers the specified location to be invalid. If necessary, click Browse... to pick the top-level directory of your Ice installation and apply your changes.(The default location in Windows it /opt/Ice-3.5.1 and in Mac is /Library/Developer/Ice-3.5.1)
+
 The Slice2Java plug-in automatically configures a workspace classpath variable named ICE_JAR_HOME that refers to the subdirectory containing the Ice JAR files. This variable is primarily intended for use in Android projects.
 
 ## Activating the Slice2Java Plug-in for a Project
@@ -40,11 +41,15 @@ You can activate the Slice2Java plug-in for your project by right-clicking on th
 [[/Images/AddSliceBuilder.png]]
 
 The plug-in immediately makes several additions to your project:
-Creates a slice subdirectory to contain your Slice files. The plug-in automatically compiles any Slice file that you add to this directory.
-Creates a generated subdirectory to hold the Java source files that the slice2java translator generates from your Slice files.
-Adds a library reference to the Ice run time JAR file (Ice.jar). The plug-in assumes that the JAR file resides in the lib subdirectory of your Ice installation.
+* Creates a slice subdirectory to contain your Slice files. The plug-in automatically compiles any Slice file that you add to this directory.
+* Creates a generated subdirectory to hold the Java source files that the slice2java translator generates from your Slice files.
+* Adds a library reference to the Ice run time JAR file (Ice.jar). The plug-in assumes that the JAR file resides in the lib subdirectory of your Ice installation.
 
-Now add the JdeRobot slice files to slice directory in your project. You can find at JdeRobot/src/stable/interfaces/slice/jderobot . After adding them you will see that java source files are automatically generated. Now you can use the methods in these files by just importing the required class.
+Now add the JdeRobot slice files to slice directory in your project. 
+
+You can find at JdeRobot/src/stable/interfaces/slice/jderobot .
+
+After adding them you will see that java source files are automatically generated (Make sure that while importing Ice files the #include are correct as otherwise the java files will not be generated). Now you can use the methods in these files by just importing the required class.
 
 [[/Images/LibrariesAdded.png]]
 
