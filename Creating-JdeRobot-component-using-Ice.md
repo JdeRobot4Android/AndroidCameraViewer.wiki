@@ -23,6 +23,7 @@ ZeroC hosts an Eclipse plug-in site that you can add to your Eclipse configurati
 * Enter a name in the Name field, such as ZeroC
 * In the Location field, enter https://zeroc.com/download/eclipse
 * Click OK
+[[Images/AddZeroC]]
 * Select the Slice2Java plug-in as per the version of ICE on your system and click Next
 * Click Next again
 * If you agree to the license terms, check the box and click Finish
