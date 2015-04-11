@@ -1,4 +1,4 @@
-This wiki explains how to get started with creating an android JdeRobot component.
+This wiki explains how to get started with creating an Android JdeRobot component.
 
 ## What you will need
 
